@@ -752,7 +752,7 @@ Trong nhóm sắc câu sinh, yathārahaṃ nghĩa là “theo sức thích hợp
 ## Tương trợ theo sức thích hợp và bốn danh uẩn hữu phần
 Miến / Burmese 25
 
-… (3) Hai đại chủng được hai đại chủng trợ bằng câu sinh, hỗ tương, y chỉ, hiện hữu và bất ly. (4) Sắc y sinh trong nhóm được cả bốn đại chủng trong nhóm trợ bằng câu sinh, y chỉ, hiện hữu và bất ly. Đây là sự trợ giúp bằng những sức duyên như thế.
+… (3) Hai đại chủng được hai đại chủng trợ bằng câu sinh, hỗ tương, y chỉ, hiện hữu và bất ly. (4) Sắc y sinh trong nhóm được cả bốn đại chủng trong nhóm trợ bằng câu sinh, y chỉ, hiện hữu và bất ly. Đây là sự trợ giúp bằng những lực duyên như thế.
 
 Hãy hiểu tương tự với bốn danh uẩn: (1) ba được một trợ, (2) một được ba trợ, (3) hai được hai trợ. Chúng trợ lẫn nhau theo sức thích hợp bằng câu sinh, hỗ tương, y chỉ, tương ưng, hiện hữu và bất ly.
 
