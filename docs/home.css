@@ -36,7 +36,7 @@ h1, h2 { font-family: var(--book-font), system-ui, sans-serif; font-weight: 500;
 h1 { margin: 0; font-size: clamp(2.35rem, 6vw, 5rem); line-height: 1.06; letter-spacing: -.045em; }
 h1 span, .subtitle span { display: block; }
 h1 span + span { margin-top: .38rem; color: #684d2c; font-size: .57em; letter-spacing: -.025em; }
-:root[data-language="en"] h1 span[lang="en"] { color: inherit; font-size: inherit; margin-top: 0; }
+h1 span[lang="pi"] { overflow-wrap: anywhere; font-style: italic; }
 .subtitle { margin: .95rem 0 0; max-width: 42rem; color: #475347; }
 .subtitle span + span { font-size: .89em; }
 .books { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.1rem; }
