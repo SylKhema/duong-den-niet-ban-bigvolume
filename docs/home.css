@@ -36,9 +36,10 @@ h1, h2 { font-family: var(--book-font), system-ui, sans-serif; font-weight: 500;
 h1 { margin: 0; font-size: clamp(2.35rem, 6vw, 5rem); line-height: 1.06; letter-spacing: -.045em; }
 h1 span, .subtitle span { display: block; }
 h1 span + span { margin-top: .38rem; color: #684d2c; font-size: .57em; letter-spacing: -.025em; }
-h1 span[lang="vi"] { font-size: clamp(1.35rem, 2.8vw, 2.5rem); line-height: 1.18; color: inherit; }
-h1 span[lang="en"] { font-size: clamp(1.15rem, 2.4vw, 2rem); line-height: 1.2; }
-h1 span[lang="pi"] { overflow-wrap: anywhere; font-style: italic; }
+.hero > div { container-type: inline-size; min-width: 0; }
+h1 span[lang="vi"] { white-space: nowrap; margin-top: .12rem; font-size: min(2rem, 6.1cqi); line-height: 1.18; color: inherit; }
+h1 span[lang="en"] { font-size: min(1.65rem, 4.9cqi); line-height: 1.2; }
+h1 span[lang="pi"] { font-size: min(5.4rem, 8.7cqi); letter-spacing: -.025em; line-height: 1.12; font-weight: 650; white-space: nowrap; font-style: italic; }
 .subtitle { margin: .95rem 0 0; max-width: 42rem; color: #475347; }
 .subtitle span + span { font-size: .89em; }
 .books { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.1rem; }
@@ -111,4 +112,9 @@ td a { font-size: .91rem; }
 :root[data-language] .translation-notice-copy { grid-template-columns: 1fr; }
 @media (max-width: 710px) {
   .translation-notice-copy { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 600px) {
+  .hero { grid-template-columns: 1fr; gap: .6rem; }
+  .hero .emblem { width: 2rem; height: auto; }
 }
