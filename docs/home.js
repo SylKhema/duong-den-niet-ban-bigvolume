@@ -12,7 +12,7 @@ if (/^#(?:tap\/[1-5](?:\/|$)|(?:downloads|home)$)/.test(location.hash)) {
     document.addEventListener('DOMContentLoaded', () => {
       document.querySelector('.language [aria-current]').removeAttribute('aria-current');
       document.querySelector('.language a[lang="' + language + '"]').setAttribute('aria-current', 'page');
-      document.title = language === 'en' ? 'The Way to Nibbāna · Pa-Auk Tawya Sayadaw' : 'Đường Đến Niết-bàn · Pa-Auk Tawya Sayadaw';
+      document.title = language === 'en' ? 'The Practice Leading to Nibbāna · Pa-Auk Tawya Sayadaw' : 'Pháp Hành đưa đến Niết bàn · Pa-Auk Tawya Sayadaw';
     });
   }
 }

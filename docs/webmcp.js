@@ -173,7 +173,7 @@
     {
       name: 'list_book_editions',
       description:
-        'List all available editions and volumes of Đường Đến Niết-bàn (Nibbānagāminipaṭipadā) by Pa-Auk Tawya Sayadaw — Complete Edition (Bộ Đại, 5 volumes, Vietnamese) and Abridged Edition (Bộ Tóm Lược / Mini, 9 volumes, Vietnamese, English, and Parallel) — including reader URLs, structured JSON endpoints, and Markdown/PDF download links.',
+        'List all available editions and volumes of Pháp Hành đưa đến Niết bàn (Nibbānagāminipaṭipadā) by Pa-Auk Tawya Sayadaw — Complete Edition (Bộ Đại, 5 volumes, Vietnamese) and Abridged Edition (Bộ Tóm Lược / Mini, 9 volumes, Vietnamese, English, and Parallel) — including reader URLs, structured JSON endpoints, and Markdown/PDF download links.',
       annotations: READ_ONLY_ANNOTATIONS,
       inputSchema: {
         type: 'object',
@@ -259,7 +259,7 @@
     {
       name: 'search_books',
       description:
-        'Full-text search (diacritic-insensitive for Vietnamese, English, and Pāli) across Đường Đến Niết-bàn (Nibbānagāminipaṭipadā): the 5-volume Complete Edition (big, Vietnamese) and/or the 9-volume Abridged Edition (mini, Vietnamese and English). Returns matching excerpts, Burmese source page numbers, and deep links.',
+        'Full-text search (diacritic-insensitive for Vietnamese, English, and Pāli) across Pháp Hành đưa đến Niết bàn (Nibbānagāminipaṭipadā): the 5-volume Complete Edition (big, Vietnamese) and/or the 9-volume Abridged Edition (mini, Vietnamese and English). Returns matching excerpts, Burmese source page numbers, and deep links.',
       annotations: READ_ONLY_ANNOTATIONS,
       inputSchema: {
         type: 'object',
@@ -467,7 +467,7 @@
     {
       name: 'get_book_passage',
       description:
-        'Retrieve the full plain text and source metadata of a specific page/section in Đường Đến Niết-bàn (big volumes 1–5 or mini volumes 1–9), or retrieve the paginated volume table of contents when page_id is omitted.',
+        'Retrieve the full plain text and source metadata of a specific page/section in Pháp Hành đưa đến Niết bàn (big volumes 1–5 or mini volumes 1–9), or retrieve the paginated volume table of contents when page_id is omitted.',
       annotations: READ_ONLY_ANNOTATIONS,
       inputSchema: {
         type: 'object',
@@ -712,7 +712,7 @@
     tools.push({
       name: 'get_public_corrections',
       description:
-        'Retrieve the list of publicly published editorial corrections and explanations from the Đường Đến Niết-bàn corrections log (/hieu-dinh.html).',
+        'Retrieve the list of publicly published editorial corrections and explanations from the Pháp Hành đưa đến Niết bàn corrections log (/hieu-dinh.html).',
       annotations: READ_ONLY_ANNOTATIONS,
       inputSchema: {
         type: 'object',

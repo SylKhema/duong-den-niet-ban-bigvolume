@@ -1,4 +1,4 @@
-# robots.txt for Đường Đến Niết-bàn (https://nibbanagamini.org)
+# robots.txt for Pháp Hành đưa đến Niết bàn (https://nibbanagamini.org)
 # Content Signals (https://contentsignals.org/) reflecting CC BY-NC 4.0:
 # Permit search indexing and query-time AI grounding with attribution; opt out of AI model training.
 User-agent: *

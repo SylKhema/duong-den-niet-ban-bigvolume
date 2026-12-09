@@ -1,9 +1,9 @@
 ---
 name: read-and-search-books
-description: Discover, fetch, search, and cite passages from Đường Đến Niết-bàn (Nibbānagāminipaṭipadā) by Pa-Auk Tawya Sayadaw across both the 5-volume Complete Edition (Bộ Đại, Vietnamese) and 9-volume Abridged Edition (Bộ Tóm Lược / Mini, Vietnamese and English) on nibbanagamini.org.
+description: Discover, fetch, search, and cite passages from Pháp Hành đưa đến Niết bàn (Nibbānagāminipaṭipadā) by Pa-Auk Tawya Sayadaw across both the 5-volume Complete Edition (Bộ Đại, Vietnamese) and 9-volume Abridged Edition (Bộ Tóm Lược / Mini, Vietnamese and English) on nibbanagamini.org.
 ---
 
-# Read and Search *Đường Đến Niết-bàn* (*Nibbānagāminipaṭipadā*)
+# Read and Search *Pháp Hành đưa đến Niết bàn* (*Nibbānagāminipaṭipadā*)
 
 Use this skill when a user asks to locate, read, quote, summarize, or search teachings from Pa-Auk Tawya Sayadaw's *Nibbānagāminipaṭipadā* hosted at `https://nibbanagamini.org`.
 

@@ -1,4 +1,4 @@
-# Đường đến Niết-bàn — Bộ Mini 9 cuốn
+# Pháp Hành đưa đến Niết bàn — Bộ Mini 9 cuốn
 
 Bản bàn giao từ Web 158, commit nguồn `4aaf875bcc07711d746b7dfd84f2d77f67c82ad5`.
 

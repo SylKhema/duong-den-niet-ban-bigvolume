@@ -1,7 +1,7 @@
 {
   "openapi": "3.1.0",
   "info": {
-    "title": "Đường Đến Niết-bàn (Nibbānagāminipaṭipadā) Static Library Data API",
+    "title": "Pháp Hành đưa đến Niết bàn (Nibbānagāminipaṭipadā) Static Library Data API",
     "version": "1.0.0",
     "summary": "Public read-only JSON and Markdown endpoints for Pa-Auk Tawya Sayadaw's Nibbānagāminipaṭipadā (Complete 5-volume and Abridged 9-volume editions).",
     "description": "Read-only static JSON datasets served via GitHub Pages at https://nibbanagamini.org with open CORS (Access-Control-Allow-Origin: *) and no authentication required. Translations were prepared with AI assistance and are awaiting formal Saṅgha review; see /llms.txt and /LICENSE (CC BY-NC 4.0).",

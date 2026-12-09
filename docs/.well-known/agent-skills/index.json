@@ -4,16 +4,16 @@
     {
       "name": "read-and-search-books",
       "type": "skill-md",
-      "description": "Discover, fetch, search, and cite passages from Đường Đến Niết-bàn (Nibbānagāminipaṭipadā) by Pa-Auk Tawya Sayadaw across both the 5-volume Complete Edition (Bộ Đại, Vietnamese) and 9-volume Abridged Edition (Bộ Tóm Lược / Mini, Vietnamese and English) on nibbanagamini.org.",
+      "description": "Discover, fetch, search, and cite passages from Pháp Hành đưa đến Niết bàn (Nibbānagāminipaṭipadā) by Pa-Auk Tawya Sayadaw across both the 5-volume Complete Edition (Bộ Đại, Vietnamese) and 9-volume Abridged Edition (Bộ Tóm Lược / Mini, Vietnamese and English) on nibbanagamini.org.",
       "url": "https://nibbanagamini.org/.well-known/agent-skills/read-and-search-books/SKILL.md",
-      "digest": "sha256:da2fb93ebb9139f1233a571cfb8c57a34be63e12b4f26707159d35d29d99d9e8"
+      "digest": "sha256:59eae7a7415eef25e1b090e07221dcb6466d9e9ce7852728ed7b37c62aa2a52f"
     },
     {
       "name": "translation-feedback",
       "type": "skill-md",
-      "description": "Look up public editorial corrections, check feedback receipt status, and guide readers on submitting translation corrections or questions for Đường Đến Niết-bàn on nibbanagamini.org.",
+      "description": "Look up public editorial corrections, check feedback receipt status, and guide readers on submitting translation corrections or questions for Pháp Hành đưa đến Niết bàn on nibbanagamini.org.",
       "url": "https://nibbanagamini.org/.well-known/agent-skills/translation-feedback/SKILL.md",
-      "digest": "sha256:7167aebaea84b91066da05527c584a1b40b95430f85da0a90ba7cb8768387773"
+      "digest": "sha256:104c1595ef77e636c507377d61f17e15dd326c804b307402c8baa6bb0dd5d506"
     }
   ]
 }

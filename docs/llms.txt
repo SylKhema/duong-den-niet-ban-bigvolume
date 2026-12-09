@@ -1,4 +1,4 @@
-# Đường Đến Niết-bàn · The Way to Nibbāna (Nibbānagāminipaṭipadā)
+# Pháp Hành đưa đến Niết bàn · The Practice Leading to Nibbāna (Nibbānagāminipaṭipadā)
 
 > Digital library of *Nibbānagāminipaṭipadā* by the Most Venerable Meditation Master Pa-Auk Tawya Sayadaw (Pa-Auk Tawya Meditation Centre, Mawlamyine, Mon State, Myanmar). Hosted statically on GitHub Pages at `https://nibbanagamini.org`.
 

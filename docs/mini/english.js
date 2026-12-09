@@ -21,8 +21,8 @@ function configureReadingLanguage(){
  });
  if(!englishOnly)return;
  document.documentElement.lang='en';
- document.title='The Way to Nibbāna — Mini Edition';
- document.querySelector('.brand').innerHTML='The Way to Nibbāna <small>MINI EDITION · 9 VOLUMES</small>';
+ document.title='The Practice Leading to Nibbāna — Mini Edition';
+ document.querySelector('.brand').innerHTML='The Practice Leading to Nibbāna <small>MINI EDITION · 9 VOLUMES</small>';
  const labels={resume:'Continue reading',records:'About this edition',collapse:'Collapse contents',expand:'Expand contents',closeSource:'Close ✕'};
  Object.entries(labels).forEach(([id,label])=>document.getElementById(id).textContent=label);
  document.querySelector('#menu').ariaLabel='Toggle table of contents';

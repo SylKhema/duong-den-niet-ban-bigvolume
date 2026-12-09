@@ -1,11 +1,11 @@
 ---
 name: translation-feedback
-description: Look up public editorial corrections, check feedback receipt status, and guide readers on submitting translation corrections or questions for Đường Đến Niết-bàn on nibbanagamini.org.
+description: Look up public editorial corrections, check feedback receipt status, and guide readers on submitting translation corrections or questions for Pháp Hành đưa đến Niết bàn on nibbanagamini.org.
 ---
 
 # Translation Feedback & Public Corrections Log
 
-Use this skill when a user wants to report a translation error, typo, or terminology question in *Đường Đến Niết-bàn* (*Nibbānagāminipaṭipadā*), check the status of a previously submitted feedback receipt code, or review published editorial corrections.
+Use this skill when a user wants to report a translation error, typo, or terminology question in *Pháp Hành đưa đến Niết bàn* (*Nibbānagāminipaṭipadā*), check the status of a previously submitted feedback receipt code, or review published editorial corrections.
 
 ## Overview
 

@@ -1,4 +1,4 @@
-# Đường Đến Niết-bàn · The Way to Nibbāna
+# Pháp Hành đưa đến Niết bàn · The Practice Leading to Nibbāna
 
 **Nibbānagāminipaṭipadā** — Two editions on the practice of tranquillity and insight meditation (*Hai bộ sách về pháp hành thiền chỉ và minh sát*)
 

@@ -134,7 +134,7 @@
   function setDisplayLanguage(value) {
     displayLanguage = value;
     document.documentElement.lang = value;
-    document.title = label('Góp ý và tra cứu — Đường Đến Niết-bàn', 'Translation feedback — The Way to Nibbāna');
+    document.title = label('Góp ý và tra cứu — Pháp Hành đưa đến Niết bàn', 'Translation feedback — The Practice Leading to Nibbāna');
     choices.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.displayLanguage === value)));
     for (const [id, labels] of Object.entries(optionLabels[value])) {
       for (const option of field(id).options) option.textContent = labels[option.value];
